@@ -1,0 +1,9 @@
+name: gate-test
+on:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: [self-hosted, linux, x64]
+    steps:
+      - run: echo "hello from self-hosted"
